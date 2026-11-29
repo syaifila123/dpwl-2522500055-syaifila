@@ -194,7 +194,6 @@ kembali.
 ### Pengujian Integrasi View Serah Terima 
 Pengujian dilakukan melalui browser untuk memastikan halaman daftar dan detail serah terima 
 kendaraan terintegrasi dengan Controller, Model, route, dan menu aplikasi. 
-Hasil pengujian: - Menu Serah Terima: [hasil pengujian]. - Halaman daftar transaksi: [hasil pengujian]. - Halaman detail transaksi: [hasil pengujian]. - Informasi penyewa, pembayaran, dan kendaraan: [hasil pengujian]. - Informasi dokumen KTP dan SIM A: [hasil pengujian]. - Tampilan form serah terima: [hasil pengujian]. - Pencegahan pemrosesan ulang: [hasil pengujian]. - Pesan notifikasi: [hasil pengujian]. 
+Hasil pengujian: - Menu Serah Terima: [Berhasil]. - Halaman daftar transaksi: [Berhasil]. - Halaman detail transaksi: [Berhasil]. - Informasi penyewa, pembayaran, dan kendaraan: [Berhasil]. - Informasi dokumen KTP dan SIM A: [Berhasil]. - Tampilan form serah terima: [Berhasil]. - Pencegahan pemrosesan ulang: [Berhasil]. - Pesan notifikasi: [Berhasil]. 
 Catatan atau kendala pengujian: 
-[Tuliskan kendala jika ditemukan, atau nyatakan tidak ada kendala berdasarkan hasil pengujian 
-aktual.]
+[ tidak ada kendala berdasarkan hasil pengujian aktual.]
