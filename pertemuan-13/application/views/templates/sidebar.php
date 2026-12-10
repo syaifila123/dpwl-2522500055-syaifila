@@ -65,6 +65,11 @@
         </a>
       </li>
       <li>
+        <a href="<?= htmlspecialchars(site_url('admin/denda'), ENT_QUOTES, 'UTF-8') ?>">
+          <i class="fa fa-gavel"></i> <span>Denda Keterlambatan</span>
+        </a>
+      </li>
+      <li>
         <a href="<?= htmlspecialchars(site_url('admin/serah-terima'), ENT_QUOTES, 'UTF-8') ?>">
           <i class="fa fa-key"></i> <span>Serah Terima</span>
         </a>
