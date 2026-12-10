@@ -87,7 +87,7 @@ $jumlahKeranjang = (int) ($jumlahKeranjang ?? 0);
             </li>
             <li class="nav-item">
               <a class="nav-link" href="<?= $e(site_url('penyewa/riwayat-transaksi')) ?>">
-                Riwayat Transaksi
+                Riwayat
               </a>
             </li>
           <?php endif; ?>
