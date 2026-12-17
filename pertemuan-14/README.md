@@ -115,3 +115,34 @@ Perubahan meliputi:
  - Mengubah label Dashboard menjadi Dasbor Analitik. - Menambahkan menu Laporan dengan submenu Laporan Sewa. - Menghubungkan submenu dengan route `admin/laporan/sewa`. - Menampilkan penanda aktif pada menu sesuai route yang sedang dibuka. - Mempertahankan menu administrasi yang telah tersedia pada P1–P13. 
  
 Navigasi menggunakan struktur menu AdminLTE 2.4.18 dan URL yang dibentuk melalui `site_url()`. 
+
+### E.3. Pemeriksaan Route dan Navigasi 
+ 
+Pemeriksaan dilakukan untuk memastikan route laporan telah diarahkan ke Controller yang sesuai dan 
+navigasi P14 telah terintegrasi dengan struktur menu aplikasi. 
+ 
+Aspek pemeriksaan meliputi: 
+ 
+1. Route `admin/laporan/sewa` diarahkan ke `Laporan_controller/sewa`. 
+2. Pemanggilan URL laporan mencapai proses pada method `sewa()`. 
+3. Menu Laporan memiliki tautan menuju route `admin/laporan/sewa`. 
+4. Menu Dasbor Analitik memiliki tautan menuju route dashboard. 
+5. Route dan menu administrasi P1–P13 tetap dipertahankan. 
+
+### E.3. Pemeriksaan Route dan Navigasi
+
+Pemeriksaan dilakukan untuk memastikan route laporan telah diarahkan ke Controller yang sesuai dan navigasi P14 telah terintegrasi dengan struktur menu aplikasi.
+
+| No. | Aspek Pemeriksaan | Hasil Aktual | Status |
+| --- | --- | --- | --- |
+| 1 | Pemetaan route laporan | Route `admin/laporan/sewa` berhasil ditambahkan pada `application/config/routes.php` dan terpetakan ke `Laporan_controller/sewa`. | Sesuai |
+| 2 | Pemanggilan method `sewa()` | Akses ke URL `http://localhost/dpwl-nim/admin/laporan/sewa` berhasil diarahkan dan mencapai eksekusi method `sewa()` pada `Laporan_controller` (ditandai dengan munculnya pesan View `admin/laporan_sewa` belum ditemukan karena baru akan dibuat pada tahap F). | Sesuai |
+| 3 | Tautan menu Laporan | Menu **Laporan** dengan submenu **Laporan Sewa** pada `application/views/templates/sidebar.php` mengarah ke `site_url('admin/laporan/sewa')` dan menampilkan penanda aktif saat dibuka. | Sesuai |
+| 4 | Tautan menu Dasbor Analitik | Label menu berhasil diubah menjadi **Dasbor Analitik**, mengarah ke `site_url('admin')`, serta memperoleh penanda `active` saat berada di halaman dasbor. | Sesuai |
+| 5 | Keberlanjutan route dan menu P1–P13 | Seluruh route serta menu administrasi sebelumnya (Manajemen Admin, Manajemen Kendaraan, Verifikasi Pembayaran, Serah Terima, Pelunasan Transaksi, Pengembalian Kendaraan, Denda Keterlambatan, dan Logout) tetap tersedia dan berfungsi normal. | Sesuai |
+| 6 | Pengendalian akses admin | Method `sewa()` pada `Laporan_controller` memanggil `require_admin_login()` sehingga akses halaman laporan tetap dilindungi oleh mekanisme autentikasi admin. | Sesuai |
+
+**Catatan temuan dan perbaikan:**
+- Muncul pesan View `admin/laporan_sewa` tidak ditemukan saat mengakses `admin/laporan/sewa`. Hal ini sesuai dengan ketentuan tahap E.3 karena menunjukkan Controller sudah berhasil mencapai proses pemanggilan View, dan pembuatan file View akan dilanjutkan pada tahap F. Tidak ditemukan kendala lain.
+
+**Status Pemeriksaan E.3:** Sesuai
