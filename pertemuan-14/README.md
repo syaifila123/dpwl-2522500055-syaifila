@@ -178,3 +178,22 @@ Hasil implementasi meliputi:
 7. Penanganan kondisi laporan tanpa data. 
 **Catatan temuan dan perbaikan:** - Tidak ada perbaikan
 **Status Implementasi:** - Selesai
+
+### F.3. Pengujian View Dasbor dan Laporan Sewa
+
+| No. | Skenario                                        | Hasil Aktual                                                                                                                              | Status   |
+| --- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1   | Menampilkan dasbor analitik                     | Dasbor analitik berhasil ditampilkan dengan enam indikator utama (KPI) sesuai data pada basis data.                                       | Berhasil |
+| 2   | Filter periode dasbor                           | Filter tanggal mulai dan selesai berfungsi; indikator dan grafik berubah sesuai periode, serta bernilai nol jika tidak ada transaksi.     | Berhasil |
+| 3   | Menampilkan grafik transaksi berdasarkan status | Grafik Doughnut dan keterangan jumlah setiap status transaksi berhasil ditampilkan menggunakan aset lokal Chart.js AdminLTE 2.4.18.       | Berhasil |
+| 4   | Menampilkan halaman Laporan Sewa                | Halaman Laporan Sewa berhasil diakses melalui menu Laporan > Laporan Sewa tanpa kendala.                                                  | Berhasil |
+| 5   | Filter periode laporan                          | Filter periode laporan berfungsi dengan baik; menampilkan pesan informasi bahwa transaksi tidak ditemukan jika periode kosong.            | Berhasil |
+| 6   | Menampilkan ringkasan pembayaran dan denda      | Rekapitulasi total pembayaran sewa berstatus valid dan total denda tampil akurat sesuai baris transaksi pada periode yang dipilih.        | Berhasil |
+| 7   | Menampilkan tabel laporan transaksi             | Tabel rincian berhasil menampilkan kolom kode sewa, penyewa, periode sewa, waktu ambil, jumlah kendaraan, status, pembayaran, dan denda.  | Berhasil |
+| 8   | Pengujian regresi menu dan fitur P1–P13         | Seluruh menu navigasi dan fitur administrasi dari pertemuan sebelumnya (P1–P13) tetap dapat diakses dan berfungsi dengan baik.            | Berhasil |
+
+Catatan pengujian:
+- Tanggal pengujian: 17 Desember 2026
+- Data uji: Periode 26 November 2026 – 10 Desember 2026 (5 transaksi sewa pada database db_dpwl_wulan: 4 selesai, 1 ditolak).
+- Temuan: Tidak ada.
+- Perbaikan: Tidak ada.
