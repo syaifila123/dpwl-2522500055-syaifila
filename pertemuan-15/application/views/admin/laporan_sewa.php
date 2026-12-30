@@ -7,10 +7,6 @@ $laporan = $laporan ?? [];
 $totalPembayaranSewa = (float) ($total_pembayaran_sewa ?? 0);
 $totalDenda = (float) ($total_denda ?? 0);
 $e = static fn($value): string => htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
-$urlCetak = site_url('admin/laporan/sewa/cetak') . '?' . http_build_query([
-  'tanggal_mulai' => $filter['tanggal_mulai'],
-  'tanggal_selesai' => $filter['tanggal_selesai']
-]);
 ?>
 <div class="content-wrapper">
   <section class="content-header">
@@ -45,9 +41,18 @@ $urlCetak = site_url('admin/laporan/sewa/cetak') . '?' . http_build_query([
               <div class="form-group">
                 <label>&nbsp;</label>
                 <div>
-                  <button type="submit" class="btn btn-primary"><i class="fa fa-search"></i> Terapkan Filter</button>
-                  <a href="<?= $e(site_url('admin/laporan/sewa')) ?>" class="btn btn-default">Periode Bulan Ini</a>
-                  <a href="<?= $e($urlCetak) ?>" target="_blank" class="btn btn-success"><i class="fa fa-print"></i> Cetak Laporan</a>
+                  <button type="submit" class="btn btn-primary">
+                    <i class="fa fa-search"></i> Terapkan Filter
+                  </button>
+                  <a href="<?= $e(site_url('admin/laporan/sewa')) ?>" class="btn btn-default">
+                    Periode Bulan Ini
+                  </a>
+                  <?php if (!$errors): ?>
+                    <a href="<?= $e(site_url('admin/laporan/sewa/cetak') . '?' . http_build_query($filter)) ?>"
+                      target="_blank" rel="noopener" class="btn btn-success">
+                      <i class="fa fa-print"></i> Cetak Laporan
+                    </a>
+                  <?php endif; ?>
                 </div>
               </div>
             </div>
