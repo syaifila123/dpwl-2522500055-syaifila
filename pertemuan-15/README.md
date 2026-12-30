@@ -213,3 +213,16 @@ Tidak ada.
 ### F.4. Kesimpulan
 
 View laporan dan keluaran cetak telah berhasil menyajikan data berdasarkan periode yang dipilih dengan rekapitulasi dan rincian transaksi yang konsisten.
+
+## Penguatan Arsitektur MVC
+## Alur Pemrosesan Aplikasi 
+Jelaskan alur permintaan mulai dari Front Controller, Router, Controller, Model, basis data, hingga 
+View. 
+### Pemisahan Tanggung Jawab 
+Jelaskan tanggung jawab Front Controller, Router, Controller, Model, dan View berdasarkan 
+implementasi P15. 
+### Pemetaan Homemade MVC dengan Framework Web 
+Dokumentasikan pemetaan komponen Homemade MVC dengan CodeIgniter 3 secara konseptual. 
+### Kesimpulan 
+Jelaskan hasil penguatan pemahaman arsitektur MVC dan relevansinya sebagai persiapan mempelajari 
+framework web. 
