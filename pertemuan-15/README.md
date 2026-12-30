@@ -142,3 +142,26 @@ Tidak ada perbaikan
  
 Controller telah [berhasil/belum berhasil] mengelola permintaan laporan dan keluaran cetak dengan 
 menggunakan sumber data serta parameter periode yang sama. 
+
+## E. Integrasi Route untuk Keluaran Cetak
+
+### E.1. Pemetaan Route
+Route baru yang ditambahkan pada `application/config/routes.php`:
+`$route['admin/laporan/sewa/cetak'] = 'Laporan_controller/cetakSewa';`
+
+### E.3. Pemeriksaan Route dan Navigasi
+Pemeriksaan dilakukan untuk memastikan route laporan telah diarahkan ke Controller yang sesuai dan navigasi P15 telah terintegrasi dengan struktur menu aplikasi.
+
+| No. | Aspek Pemeriksaan | Hasil Aktual | Status |
+| --- | ----------------- | ------------ | ------ |
+| 1 | Pemetaan route laporan | Route `admin/laporan/sewa` diarahkan ke `Laporan_controller/sewa` dan route `admin/laporan/sewa/cetak` diarahkan ke `Laporan_controller/cetakSewa`. | Sesuai |
+| 2 | Pemanggilan method `sewa()` | URL `admin/laporan/sewa` berhasil memanggil method `sewa()` pada `Laporan_controller`. | Sesuai |
+| 3 | Tautan menu Laporan | Menu Laporan pada sidebar admin memiliki tautan menuju route `admin/laporan/sewa`. | Sesuai |
+| 4 | Tautan menu Dasbor Analitik | Menu Dasbor Analitik memiliki tautan menuju route dashboard (`admin`). | Sesuai |
+| 5 | Keberlanjutan route dan menu P1–P14 | Seluruh route dan menu administrasi dari P1–P14 tetap tersedia dan tidak terhapus. | Sesuai |
+| 6 | Pengendalian akses admin | Akses ke route laporan dan cetak tetap melalui pemeriksaan autentikasi admin (`require_admin_login()`). | Sesuai |
+
+**Catatan temuan dan perbaikan:**
+- Tidak ada kendala. Route keluaran cetak berhasil diintegrasikan tanpa mengganggu route P1–P14.
+
+**Status Pemeriksaan E.3:** Sesuai
